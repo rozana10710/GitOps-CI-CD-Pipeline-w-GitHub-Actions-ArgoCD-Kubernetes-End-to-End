@@ -28,7 +28,7 @@ managedNodeGroups:
         cloudWatch: true
         ebs: true
       attachPolicyARNs:
-        - arn:aws:iam::aws:policy/AmazonEBSCSIDriverPolicy
+        - arn:aws:iam::aws:policy/service-role/AmazonEBSCSIDriverPolicy
     labels:
       role: worker
     tags:
